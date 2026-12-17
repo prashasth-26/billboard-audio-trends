@@ -179,3 +179,7 @@ docs/       model results and the Tableau guide
 tasks/      the PRD and task list for this project
 data/       raw data, database and exports (git-ignored)
 ```
+
+## How this was built
+
+Built with AI assistance (Claude Code), which wrote most of the code, SQL and tests. I chose the questions and the top-5 target, made the call to drop the 3,000 unreliable rows, built the Tableau dashboard, and verified the results from a fresh clone.
